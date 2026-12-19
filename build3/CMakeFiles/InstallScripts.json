@@ -1,0 +1,11 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/_SEM_3/Database/maze-solver/build3/cmake_install.cmake",
+		"D:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/cmake_install.cmake",
+		"D:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/cmake_install.cmake",
+		"D:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/external/glfw/cmake_install.cmake",
+		"D:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/external/glfw/src/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

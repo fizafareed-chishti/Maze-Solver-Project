@@ -1,0 +1,200 @@
+[
+{
+  "directory": "D:/_SEM_3/Database/maze-solver/build3",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -ID:/_SEM_3/Database/maze-solver/src -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/include -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles\\MazeSolver.dir\\src\\main.cpp.obj -c D:\\_SEM_3\\Database\\maze-solver\\src\\main.cpp",
+  "file": "D:/_SEM_3/Database/maze-solver/src/main.cpp",
+  "output": "D:/_SEM_3/Database/maze-solver/build3/CMakeFiles/MazeSolver.dir/src/main.cpp.obj"
+},
+{
+  "directory": "D:/_SEM_3/Database/maze-solver/build3",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -ID:/_SEM_3/Database/maze-solver/src -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/include -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles\\MazeSolver.dir\\src\\Maze.cpp.obj -c D:\\_SEM_3\\Database\\maze-solver\\src\\Maze.cpp",
+  "file": "D:/_SEM_3/Database/maze-solver/src/Maze.cpp",
+  "output": "D:/_SEM_3/Database/maze-solver/build3/CMakeFiles/MazeSolver.dir/src/Maze.cpp.obj"
+},
+{
+  "directory": "D:/_SEM_3/Database/maze-solver/build3",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -ID:/_SEM_3/Database/maze-solver/src -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/include -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles\\MazeSolver.dir\\src\\Algorithms.cpp.obj -c D:\\_SEM_3\\Database\\maze-solver\\src\\Algorithms.cpp",
+  "file": "D:/_SEM_3/Database/maze-solver/src/Algorithms.cpp",
+  "output": "D:/_SEM_3/Database/maze-solver/build3/CMakeFiles/MazeSolver.dir/src/Algorithms.cpp.obj"
+},
+{
+  "directory": "D:/_SEM_3/Database/maze-solver/build3",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -ID:/_SEM_3/Database/maze-solver/src -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/include -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles\\MazeSolver.dir\\src\\MazeGenerator.cpp.obj -c D:\\_SEM_3\\Database\\maze-solver\\src\\MazeGenerator.cpp",
+  "file": "D:/_SEM_3/Database/maze-solver/src/MazeGenerator.cpp",
+  "output": "D:/_SEM_3/Database/maze-solver/build3/CMakeFiles/MazeSolver.dir/src/MazeGenerator.cpp.obj"
+},
+{
+  "directory": "D:/_SEM_3/Database/maze-solver/build3",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -ID:/_SEM_3/Database/maze-solver/src -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/include -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles\\MazeSolver.dir\\src\\Gui.cpp.obj -c D:\\_SEM_3\\Database\\maze-solver\\src\\Gui.cpp",
+  "file": "D:/_SEM_3/Database/maze-solver/src/Gui.cpp",
+  "output": "D:/_SEM_3/Database/maze-solver/build3/CMakeFiles/MazeSolver.dir/src/Gui.cpp.obj"
+},
+{
+  "directory": "D:/_SEM_3/Database/maze-solver/build3",
+  "command": "C:\\msys64\\ucrt64\\bin\\cc.exe -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -D_CRT_SECURE_NO_WARNINGS -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src -isystem C:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/include -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -std=gnu99 -o _deps\\raylib-build\\raylib\\CMakeFiles\\raylib.dir\\raudio.c.obj -c C:\\Users\\User\\Downloads\\raylib-5.5\\raylib-5.5\\src\\raudio.c",
+  "file": "C:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/raudio.c",
+  "output": "D:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/CMakeFiles/raylib.dir/raudio.c.obj"
+},
+{
+  "directory": "D:/_SEM_3/Database/maze-solver/build3",
+  "command": "C:\\msys64\\ucrt64\\bin\\cc.exe -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -D_CRT_SECURE_NO_WARNINGS -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src -isystem C:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/include -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -std=gnu99 -o _deps\\raylib-build\\raylib\\CMakeFiles\\raylib.dir\\rcore.c.obj -c C:\\Users\\User\\Downloads\\raylib-5.5\\raylib-5.5\\src\\rcore.c",
+  "file": "C:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/rcore.c",
+  "output": "D:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/CMakeFiles/raylib.dir/rcore.c.obj"
+},
+{
+  "directory": "D:/_SEM_3/Database/maze-solver/build3",
+  "command": "C:\\msys64\\ucrt64\\bin\\cc.exe -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -D_CRT_SECURE_NO_WARNINGS -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src -isystem C:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/include -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -std=gnu99 -o _deps\\raylib-build\\raylib\\CMakeFiles\\raylib.dir\\rmodels.c.obj -c C:\\Users\\User\\Downloads\\raylib-5.5\\raylib-5.5\\src\\rmodels.c",
+  "file": "C:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/rmodels.c",
+  "output": "D:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/CMakeFiles/raylib.dir/rmodels.c.obj"
+},
+{
+  "directory": "D:/_SEM_3/Database/maze-solver/build3",
+  "command": "C:\\msys64\\ucrt64\\bin\\cc.exe -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -D_CRT_SECURE_NO_WARNINGS -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src -isystem C:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/include -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -std=gnu99 -o _deps\\raylib-build\\raylib\\CMakeFiles\\raylib.dir\\rshapes.c.obj -c C:\\Users\\User\\Downloads\\raylib-5.5\\raylib-5.5\\src\\rshapes.c",
+  "file": "C:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/rshapes.c",
+  "output": "D:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/CMakeFiles/raylib.dir/rshapes.c.obj"
+},
+{
+  "directory": "D:/_SEM_3/Database/maze-solver/build3",
+  "command": "C:\\msys64\\ucrt64\\bin\\cc.exe -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -D_CRT_SECURE_NO_WARNINGS -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src -isystem C:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/include -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -std=gnu99 -o _deps\\raylib-build\\raylib\\CMakeFiles\\raylib.dir\\rtext.c.obj -c C:\\Users\\User\\Downloads\\raylib-5.5\\raylib-5.5\\src\\rtext.c",
+  "file": "C:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/rtext.c",
+  "output": "D:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/CMakeFiles/raylib.dir/rtext.c.obj"
+},
+{
+  "directory": "D:/_SEM_3/Database/maze-solver/build3",
+  "command": "C:\\msys64\\ucrt64\\bin\\cc.exe -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -D_CRT_SECURE_NO_WARNINGS -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src -isystem C:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/include -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -std=gnu99 -o _deps\\raylib-build\\raylib\\CMakeFiles\\raylib.dir\\rtextures.c.obj -c C:\\Users\\User\\Downloads\\raylib-5.5\\raylib-5.5\\src\\rtextures.c",
+  "file": "C:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/rtextures.c",
+  "output": "D:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/CMakeFiles/raylib.dir/rtextures.c.obj"
+},
+{
+  "directory": "D:/_SEM_3/Database/maze-solver/build3",
+  "command": "C:\\msys64\\ucrt64\\bin\\cc.exe -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -D_CRT_SECURE_NO_WARNINGS -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src -isystem C:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/include -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -std=gnu99 -o _deps\\raylib-build\\raylib\\CMakeFiles\\raylib.dir\\utils.c.obj -c C:\\Users\\User\\Downloads\\raylib-5.5\\raylib-5.5\\src\\utils.c",
+  "file": "C:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/utils.c",
+  "output": "D:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/CMakeFiles/raylib.dir/utils.c.obj"
+},
+{
+  "directory": "D:/_SEM_3/Database/maze-solver/build3",
+  "command": "C:\\msys64\\ucrt64\\bin\\cc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/include -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/src -ID:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/external/glfw/src -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -std=c99 -Wall -o _deps\\raylib-build\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\context.c.obj -c C:\\Users\\User\\Downloads\\raylib-5.5\\raylib-5.5\\src\\external\\glfw\\src\\context.c",
+  "file": "C:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/src/context.c",
+  "output": "D:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/context.c.obj"
+},
+{
+  "directory": "D:/_SEM_3/Database/maze-solver/build3",
+  "command": "C:\\msys64\\ucrt64\\bin\\cc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/include -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/src -ID:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/external/glfw/src -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -std=c99 -Wall -o _deps\\raylib-build\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\init.c.obj -c C:\\Users\\User\\Downloads\\raylib-5.5\\raylib-5.5\\src\\external\\glfw\\src\\init.c",
+  "file": "C:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/src/init.c",
+  "output": "D:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/init.c.obj"
+},
+{
+  "directory": "D:/_SEM_3/Database/maze-solver/build3",
+  "command": "C:\\msys64\\ucrt64\\bin\\cc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/include -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/src -ID:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/external/glfw/src -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -std=c99 -Wall -o _deps\\raylib-build\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\input.c.obj -c C:\\Users\\User\\Downloads\\raylib-5.5\\raylib-5.5\\src\\external\\glfw\\src\\input.c",
+  "file": "C:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/src/input.c",
+  "output": "D:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/input.c.obj"
+},
+{
+  "directory": "D:/_SEM_3/Database/maze-solver/build3",
+  "command": "C:\\msys64\\ucrt64\\bin\\cc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/include -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/src -ID:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/external/glfw/src -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -std=c99 -Wall -o _deps\\raylib-build\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\monitor.c.obj -c C:\\Users\\User\\Downloads\\raylib-5.5\\raylib-5.5\\src\\external\\glfw\\src\\monitor.c",
+  "file": "C:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/src/monitor.c",
+  "output": "D:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/monitor.c.obj"
+},
+{
+  "directory": "D:/_SEM_3/Database/maze-solver/build3",
+  "command": "C:\\msys64\\ucrt64\\bin\\cc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/include -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/src -ID:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/external/glfw/src -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -std=c99 -Wall -o _deps\\raylib-build\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\platform.c.obj -c C:\\Users\\User\\Downloads\\raylib-5.5\\raylib-5.5\\src\\external\\glfw\\src\\platform.c",
+  "file": "C:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/src/platform.c",
+  "output": "D:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/platform.c.obj"
+},
+{
+  "directory": "D:/_SEM_3/Database/maze-solver/build3",
+  "command": "C:\\msys64\\ucrt64\\bin\\cc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/include -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/src -ID:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/external/glfw/src -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -std=c99 -Wall -o _deps\\raylib-build\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\vulkan.c.obj -c C:\\Users\\User\\Downloads\\raylib-5.5\\raylib-5.5\\src\\external\\glfw\\src\\vulkan.c",
+  "file": "C:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/src/vulkan.c",
+  "output": "D:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/vulkan.c.obj"
+},
+{
+  "directory": "D:/_SEM_3/Database/maze-solver/build3",
+  "command": "C:\\msys64\\ucrt64\\bin\\cc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/include -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/src -ID:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/external/glfw/src -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -std=c99 -Wall -o _deps\\raylib-build\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\window.c.obj -c C:\\Users\\User\\Downloads\\raylib-5.5\\raylib-5.5\\src\\external\\glfw\\src\\window.c",
+  "file": "C:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/src/window.c",
+  "output": "D:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/window.c.obj"
+},
+{
+  "directory": "D:/_SEM_3/Database/maze-solver/build3",
+  "command": "C:\\msys64\\ucrt64\\bin\\cc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/include -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/src -ID:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/external/glfw/src -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -std=c99 -Wall -o _deps\\raylib-build\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\egl_context.c.obj -c C:\\Users\\User\\Downloads\\raylib-5.5\\raylib-5.5\\src\\external\\glfw\\src\\egl_context.c",
+  "file": "C:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/src/egl_context.c",
+  "output": "D:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/egl_context.c.obj"
+},
+{
+  "directory": "D:/_SEM_3/Database/maze-solver/build3",
+  "command": "C:\\msys64\\ucrt64\\bin\\cc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/include -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/src -ID:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/external/glfw/src -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -std=c99 -Wall -o _deps\\raylib-build\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\osmesa_context.c.obj -c C:\\Users\\User\\Downloads\\raylib-5.5\\raylib-5.5\\src\\external\\glfw\\src\\osmesa_context.c",
+  "file": "C:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/src/osmesa_context.c",
+  "output": "D:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/osmesa_context.c.obj"
+},
+{
+  "directory": "D:/_SEM_3/Database/maze-solver/build3",
+  "command": "C:\\msys64\\ucrt64\\bin\\cc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/include -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/src -ID:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/external/glfw/src -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -std=c99 -Wall -o _deps\\raylib-build\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\null_init.c.obj -c C:\\Users\\User\\Downloads\\raylib-5.5\\raylib-5.5\\src\\external\\glfw\\src\\null_init.c",
+  "file": "C:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/src/null_init.c",
+  "output": "D:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/null_init.c.obj"
+},
+{
+  "directory": "D:/_SEM_3/Database/maze-solver/build3",
+  "command": "C:\\msys64\\ucrt64\\bin\\cc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/include -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/src -ID:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/external/glfw/src -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -std=c99 -Wall -o _deps\\raylib-build\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\null_monitor.c.obj -c C:\\Users\\User\\Downloads\\raylib-5.5\\raylib-5.5\\src\\external\\glfw\\src\\null_monitor.c",
+  "file": "C:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/src/null_monitor.c",
+  "output": "D:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/null_monitor.c.obj"
+},
+{
+  "directory": "D:/_SEM_3/Database/maze-solver/build3",
+  "command": "C:\\msys64\\ucrt64\\bin\\cc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/include -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/src -ID:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/external/glfw/src -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -std=c99 -Wall -o _deps\\raylib-build\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\null_window.c.obj -c C:\\Users\\User\\Downloads\\raylib-5.5\\raylib-5.5\\src\\external\\glfw\\src\\null_window.c",
+  "file": "C:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/src/null_window.c",
+  "output": "D:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/null_window.c.obj"
+},
+{
+  "directory": "D:/_SEM_3/Database/maze-solver/build3",
+  "command": "C:\\msys64\\ucrt64\\bin\\cc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/include -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/src -ID:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/external/glfw/src -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -std=c99 -Wall -o _deps\\raylib-build\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\null_joystick.c.obj -c C:\\Users\\User\\Downloads\\raylib-5.5\\raylib-5.5\\src\\external\\glfw\\src\\null_joystick.c",
+  "file": "C:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/src/null_joystick.c",
+  "output": "D:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/null_joystick.c.obj"
+},
+{
+  "directory": "D:/_SEM_3/Database/maze-solver/build3",
+  "command": "C:\\msys64\\ucrt64\\bin\\cc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/include -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/src -ID:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/external/glfw/src -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -std=c99 -Wall -o _deps\\raylib-build\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\win32_module.c.obj -c C:\\Users\\User\\Downloads\\raylib-5.5\\raylib-5.5\\src\\external\\glfw\\src\\win32_module.c",
+  "file": "C:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/src/win32_module.c",
+  "output": "D:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_module.c.obj"
+},
+{
+  "directory": "D:/_SEM_3/Database/maze-solver/build3",
+  "command": "C:\\msys64\\ucrt64\\bin\\cc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/include -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/src -ID:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/external/glfw/src -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -std=c99 -Wall -o _deps\\raylib-build\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\win32_time.c.obj -c C:\\Users\\User\\Downloads\\raylib-5.5\\raylib-5.5\\src\\external\\glfw\\src\\win32_time.c",
+  "file": "C:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/src/win32_time.c",
+  "output": "D:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_time.c.obj"
+},
+{
+  "directory": "D:/_SEM_3/Database/maze-solver/build3",
+  "command": "C:\\msys64\\ucrt64\\bin\\cc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/include -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/src -ID:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/external/glfw/src -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -std=c99 -Wall -o _deps\\raylib-build\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\win32_thread.c.obj -c C:\\Users\\User\\Downloads\\raylib-5.5\\raylib-5.5\\src\\external\\glfw\\src\\win32_thread.c",
+  "file": "C:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/src/win32_thread.c",
+  "output": "D:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_thread.c.obj"
+},
+{
+  "directory": "D:/_SEM_3/Database/maze-solver/build3",
+  "command": "C:\\msys64\\ucrt64\\bin\\cc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/include -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/src -ID:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/external/glfw/src -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -std=c99 -Wall -o _deps\\raylib-build\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\win32_init.c.obj -c C:\\Users\\User\\Downloads\\raylib-5.5\\raylib-5.5\\src\\external\\glfw\\src\\win32_init.c",
+  "file": "C:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/src/win32_init.c",
+  "output": "D:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_init.c.obj"
+},
+{
+  "directory": "D:/_SEM_3/Database/maze-solver/build3",
+  "command": "C:\\msys64\\ucrt64\\bin\\cc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/include -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/src -ID:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/external/glfw/src -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -std=c99 -Wall -o _deps\\raylib-build\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\win32_joystick.c.obj -c C:\\Users\\User\\Downloads\\raylib-5.5\\raylib-5.5\\src\\external\\glfw\\src\\win32_joystick.c",
+  "file": "C:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/src/win32_joystick.c",
+  "output": "D:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_joystick.c.obj"
+},
+{
+  "directory": "D:/_SEM_3/Database/maze-solver/build3",
+  "command": "C:\\msys64\\ucrt64\\bin\\cc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/include -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/src -ID:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/external/glfw/src -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -std=c99 -Wall -o _deps\\raylib-build\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\win32_monitor.c.obj -c C:\\Users\\User\\Downloads\\raylib-5.5\\raylib-5.5\\src\\external\\glfw\\src\\win32_monitor.c",
+  "file": "C:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/src/win32_monitor.c",
+  "output": "D:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_monitor.c.obj"
+},
+{
+  "directory": "D:/_SEM_3/Database/maze-solver/build3",
+  "command": "C:\\msys64\\ucrt64\\bin\\cc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/include -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/src -ID:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/external/glfw/src -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -std=c99 -Wall -o _deps\\raylib-build\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\win32_window.c.obj -c C:\\Users\\User\\Downloads\\raylib-5.5\\raylib-5.5\\src\\external\\glfw\\src\\win32_window.c",
+  "file": "C:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/src/win32_window.c",
+  "output": "D:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_window.c.obj"
+},
+{
+  "directory": "D:/_SEM_3/Database/maze-solver/build3",
+  "command": "C:\\msys64\\ucrt64\\bin\\cc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/include -IC:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/src -ID:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/external/glfw/src -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -std=c99 -Wall -o _deps\\raylib-build\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\wgl_context.c.obj -c C:\\Users\\User\\Downloads\\raylib-5.5\\raylib-5.5\\src\\external\\glfw\\src\\wgl_context.c",
+  "file": "C:/Users/User/Downloads/raylib-5.5/raylib-5.5/src/external/glfw/src/wgl_context.c",
+  "output": "D:/_SEM_3/Database/maze-solver/build3/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/wgl_context.c.obj"
+}
+]
